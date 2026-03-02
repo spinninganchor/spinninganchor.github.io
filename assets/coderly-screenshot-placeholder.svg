@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1950" role="img" aria-label="Coderly screenshot placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#153e37" />
+      <stop offset="100%" stop-color="#1f6f5d" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1950" fill="url(#bg)"/>
+  <g fill="#dcefe8" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="900" font-size="82" font-weight="700">Coderly Preview</text>
+    <text x="450" y="990" font-size="36">Replace this file with your app screenshot:</text>
+    <text x="450" y="1050" font-size="36">assets/coderly-screenshot.png</text>
+  </g>
+</svg>
